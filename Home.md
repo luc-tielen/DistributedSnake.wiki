@@ -5,10 +5,10 @@ We plan to make a game 'snake' over 2 (embedded) computers, connected and commun
 
 ## Needed hardware
 
-2 Raspberry Pi B+ boards 
-2 power-supplies for Raspberry Pi
-2 wireless ethernet USB-dongles
-1 wireless ethernet switch
-1 LED (take a couple of them, it's a non-cost)
-1 pushbutton
-1 prototyping board
+* 2 Raspberry Pi B+ boards 
+* 2 power-supplies for Raspberry Pi
+* 2 wireless ethernet USB-dongles
+* 1 wireless ethernet switch
+* 1 LED (take a couple of them, it's a non-cost)
+* 1 pushbutton
+* 1 prototyping board
